@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <style>
+    body {
+      background-image: url('photo_2026-02-14_18-10-42.jpg'); /* ضع اسم الصورة هنا */
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+<style>
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 20px;
+  text-align: center;
+  background: pink;
+  padding-top: 50px;
+  line-height: 1.6;
+}
+input, button {
+  padding: 10px;
+  font-size: 16px;
+  margin: 5px;
+}
+#main { display: none; }
+.gallery img {
+  width: 200px;
+  margin: 10px;
+  border-radius: 10px;
+}
+#counter {
+  font-size: 28px;
+  margin: 20px 0;
+  text-align: center;
+}
+.message {
+  font-size: 24px;
+  color: rgb(0, 34, 128);
+}
+</style>
+</head>
+
+<body>
+
+<!-- شاشة الباسورد -->
+<div id="login">
+  <h2>Enter password pls. ❤️</h2>
+  <input type="password" id="pass" placeholder="مثال: لو مهتمة كنتي عرفتي يا هانم">
+  <br>
+  <button id="btn">دخول</button>
+</div>
+
+<!-- الصفحة الرئيسية -->
+<div id="main">
+  <h1>Love you ya Mariomty ❤️</h1>
+
+  <!-- العداد -->
+  <p id="counter"></p>
+
+  <!-- الرسالة -->
+  <p class="message">
+فتحتي الباسورد لوحدك ولا فضلتي تزني عليا لحد ما خدتيه مني يا فالحة ؟<br>
+المهم يا ستي اني بحبك عارف اني ساعات ببقى رخم بس عشان معاكي ببقى على طبيعتي و مش عامل للكلام حساب بس في المطلق انا بموت فيكي و مش بعشقك بس انا حبي ليك كسر حواجز كتير مكنتش متخيل ان حد يكسرها و معاكي عرفت طعم حاجات كتير حلوة انتي نعمة والله العظيم<br>
+اي نعم بقالك فترة مش بتسمعي الكلام و لسانك طويل و الرد الكلمة ب كلمة🙄<br>
+بس والله العظيم مقدرش اعيش من غيرك والله انا بدمن وجودك و بخاف من غيابك<br>
+انتي فارقة والله العظيم و مش متخيلة اني قد ايه بحبك و قد ايه بخاف اتحرم منك انتي الحاجة الوحيدة الي لو راحت انا هتوه<br>
+انا من غيرك والله بتوه و بتعب و بحس اني مش لاقيني<br>
+انتي فعلا والله نصي التاني<br>
+بحبك يا مريومتي ❤️<br>
+Happy valentine's day ❤️
+  </p>
+
+  <!-- الصور -->
+  <div class="gallery">
+    <img src="photo_2026-02-14_18-10-34.jpg">
+    <img src="photo_2026-02-14_18-10-42.jpg">
+    <img src="photo_2026-02-14_18-10-48.jpg">
+    <img src="Snapchat-906454255.jpg">
+  </div>
+
+  <!-- الأغنية -->
+  <audio controls autoplay>
+    <source src="You_are_my_heart_and_my_whole_world_Happy_Valentine_s_Day_my_love.mp3" type="audio/mp3">
+  </audio>
+</div>
+
+<script>
+// كلمة السر
+let password = "1712"; 
+
+document.getElementById("btn").onclick = function() {
+  let entered = document.getElementById("pass").value;
+  if(entered === password){
+    document.getElementById("login").style.display = "none";
+    document.getElementById("main").style.display = "block";
+  } else {
+    alert("غلط يا هااااانم حطي الباسورد صح بدل ما انكد عليكي");
+  }
+}
+
+// العداد
+let startDate = new Date("2021-09-03"); 
+setInterval(()=>{
+  let now = new Date();
+  let diff = now - startDate;
+  let days = Math.floor(diff / (1000*60*60*24));
+  let hours = Math.floor((diff / (1000*60*60)) % 24);
+  document.getElementById("counter").innerHTML =
+    "بقالنا مع بعض: " + days + " يوم و " + hours + " ساعة ❤️";
+},1000);
+</script>
+
+</body>
+</html>
